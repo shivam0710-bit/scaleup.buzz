@@ -1,0 +1,200 @@
+
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const services = [
+  {
+    title: 'GST Registration',
+    description: 'Assistance with new GST registration and required documentation.'
+  },
+  {
+    title: 'GST Return Filing',
+    description: 'Assistance with regular GST returns, including GSTR-1 and GSTR-3B.'
+  },
+  {
+    title: 'Income Tax Return Filing',
+    description: 'ITR filing assistance for individuals, freelancers and businesses.'
+  },
+  {
+    title: 'TDS Return Assistance',
+    description: 'Support with TDS return preparation and filing.'
+  },
+  {
+    title: 'Tax Consultation',
+    description: 'General tax planning and compliance guidance.'
+  },
+  {
+    title: 'Tax Notice Assistance',
+    description: 'Assistance in understanding tax notices and preparing responses.'
+  }
+];
+---
+
+<BaseLayout
+  title="GST & Income Tax Services"
+  description="GST registration, GST return filing, ITR filing and tax assistance for individuals and businesses."
+>
+  <main class="tax-page">
+    <section class="tax-hero">
+      <span class="eyebrow">GST & TAX SOLUTIONS</span>
+      <h1>Tax Compliance, <span>Simplified.</span></h1>
+      <p>
+        Get assistance with GST registration, GST returns, income tax
+        filing and essential tax compliance services.
+      </p>
+      <a href="/contact/" class="tax-button">Enquire Now ↗</a>
+    </section>
+
+    <section class="tax-services">
+      <div class="tax-heading">
+        <span class="eyebrow">WHAT WE OFFER</span>
+        <h2>Our Tax Services</h2>
+      </div>
+
+      <div class="tax-grid">
+        {services.map((service, index) => (
+          <article class="tax-card">
+            <span class="tax-number">0{index + 1}</span>
+            <h3>{service.title}</h3>
+            <p>{service.description}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="tax-note">
+      <h2>Need help with tax compliance?</h2>
+      <p>Contact us to discuss your requirements and available services.</p>
+      <a href="/contact/" class="tax-button">Contact Our Team ↗</a>
+      <small>
+        Services are subject to professional eligibility, applicable
+        authorisations and review of your requirements.
+      </small>
+    </section>
+  </main>
+</BaseLayout>
+
+
+<style>
+  .tax-page {
+    background: #0b0b0c;
+    color: #f5f0e6;
+    min-height: 100vh;
+    padding: 80px 6%;
+  }
+
+  .tax-hero {
+    max-width: 850px;
+    margin: 50px auto 110px;
+    text-align: center;
+  }
+
+  .eyebrow {
+    color: #c6a15b;
+    letter-spacing: 3px;
+    font-size: 12px;
+  }
+
+  .tax-hero h1 {
+    font-size: clamp(42px, 7vw, 82px);
+    line-height: 1.08;
+    margin: 25px 0;
+    color: #f5f0e6;
+  }
+
+  .tax-hero h1 span {
+    color: #c6a15b;
+  }
+
+  .tax-hero p,
+  .tax-note p {
+    color: #aaa398;
+    line-height: 1.8;
+  }
+
+  .tax-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 25px;
+    background: #c6a15b;
+    color: #0b0b0c;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background .3s ease, transform .3s ease;
+  }
+
+  .tax-button:hover {
+    background: #e2c98f;
+    transform: translateY(-3px);
+  }
+
+  .tax-heading {
+    text-align: center;
+    margin-bottom: 45px;
+  }
+
+  .tax-heading h2,
+  .tax-note h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    color: #e2c98f;
+  }
+
+  .tax-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .tax-card {
+    padding: 30px;
+    border: 1px solid #302b23;
+    background: #171615;
+    border-radius: 4px;
+    transition: border-color .3s ease, transform .3s ease;
+  }
+
+  .tax-card:hover {
+    border-color: #c6a15b;
+    transform: translateY(-5px);
+  }
+
+  .tax-number {
+    color: #c6a15b;
+    font-size: 13px;
+  }
+
+  .tax-card h3 {
+    margin-top: 25px;
+    font-size: 21px;
+    color: #f5f0e6;
+  }
+
+  .tax-card p {
+    color: #aaa398;
+    line-height: 1.7;
+  }
+
+  .tax-note {
+    text-align: center;
+    max-width: 700px;
+    margin: 110px auto 30px;
+  }
+
+  .tax-note small {
+    display: block;
+    color: #aaa398;
+    line-height: 1.7;
+    margin-top: 30px;
+  }
+
+  @media (max-width: 750px) {
+    .tax-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .tax-page {
+      padding: 45px 5%;
+    }
+  }
+</style>

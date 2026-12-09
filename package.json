@@ -1,0 +1,16 @@
+{
+  "name": "luxury-3d-agency",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.7.0",
+    "gsap": "^3.13.0",
+    "three": "^0.175.0"
+  },
+  "devDependencies": {}
+}

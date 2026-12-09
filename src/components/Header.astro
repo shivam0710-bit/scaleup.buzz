@@ -1,0 +1,32 @@
+---
+const links = [
+  ['Services', '/#services'],
+  ['GST & Income Tax', '/services/gst-income-tax/'],
+  ['Work', '/work/'],
+  ['About', '/about/'],
+  ['Insights', '/insights/'],
+];
+---
+<header class="site-header">
+  <a class="brand" href="/" aria-label="SCALEUP Digital and Business Solutions home">
+  <span class="brand-mark">S</span>
+  <span class="brand-text">
+    <strong>SCALEUP<span class="brand-dot">.</span></strong>
+    <small>DIGITAL &amp; BUSINESS SOLUTIONS</small>
+  </span>
+</a>
+  <nav class="desktop-nav" aria-label="Main navigation">
+    {links.map(([label, href]) => <a href={href}>{label}</a>)}
+  </nav>
+  <a class="header-cta" href="/contact/">Let’s talk <span>↗</span></a>
+  <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.desktop-nav');
+  toggle?.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    nav?.classList.toggle('nav-open', !open);
+  });
+</script>
