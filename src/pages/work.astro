@@ -1,4 +1,72 @@
+
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';import Header from '../components/Header.astro';import Footer from '../components/Footer.astro';import '../styles/global.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
 ---
-<BaseLayout title="Selected Work | YOUR BRAND" description="Explore illustrative concepts for web, app and digital growth projects."><Header/><main class="shell"><section class="page-hero"><span class="eyebrow">Selected work</span><h1>Ideas made<br/><em>tangible.</em></h1><p>Explore the kind of digital experiences we love to create. The concepts below are visual placeholders and will be replaced with verified client projects before launch.</p></section><div class="work-grid"><article class="work-card"><div class="work-art"><div class="mock-window"><div class="mock-bar"></div><div class="mock-block"></div></div></div><div class="work-meta"><div><h3>Digital storefront concept</h3><p>Web design · Ecommerce</p></div><span>Concept 01</span></div></article><article class="work-card"><div class="work-art alt"><div class="mock-window phone"><div class="mock-bar"></div><div class="mock-block"></div></div></div><div class="work-meta"><div><h3>Mobile product concept</h3><p>App design · Product</p></div><span>Concept 02</span></div></article></div><section class="section"><div class="cta-band"><div><h2>Your project could be next.</h2><p>Let’s turn your idea into a considered digital experience.</p></div><a class="button" href="/contact/">Start a project ↗</a></div></section></main><Footer/></BaseLayout>
+
+<BaseLayout
+  title="Our Work & Portfolio | Website and App Concepts | ScaleUp Agency"
+  description="Explore website design, ecommerce and mobile app concepts from ScaleUp Agency. Discover our approach to digital experiences and business growth."
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <span class="eyebrow">ScaleUp Agency / Selected Work</span>
+      <h1>Ideas made<br /><em>tangible.</em></h1>
+      <p>
+        Explore examples of the digital experiences we aim to create,
+        from business websites and ecommerce concepts to mobile application
+        interfaces. These are illustrative concepts, not verified client projects.
+      </p>
+    </section>
+
+    <div class="work-grid">
+      <article class="work-card">
+        <div class="work-art">
+          <div class="mock-window">
+            <div class="mock-bar"></div>
+            <div class="mock-block"></div>
+          </div>
+        </div>
+        <div class="work-meta">
+          <div>
+            <h3>Digital Storefront Concept</h3>
+            <p>Website Design · Ecommerce</p>
+          </div>
+          <span>Concept 01</span>
+        </div>
+      </article>
+
+      <article class="work-card">
+        <div class="work-art alt">
+          <div class="mock-window phone">
+            <div class="mock-bar"></div>
+            <div class="mock-block"></div>
+          </div>
+        </div>
+        <div class="work-meta">
+          <div>
+            <h3>Mobile Product Concept</h3>
+            <p>App Design · Mobile Experience</p>
+          </div>
+          <span>Concept 02</span>
+        </div>
+      </article>
+    </div>
+
+    <section class="section">
+      <div class="cta-band">
+        <div>
+          <h2>Your project could be next.</h2>
+          <p>
+            Let's turn your business idea into a thoughtful digital experience.
+          </p>
+        </div>
+        <a class="button" href="/contact/">Start a project ↗</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

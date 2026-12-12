@@ -1,5 +1,65 @@
+
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';import Header from '../../components/Header.astro';import Footer from '../../components/Footer.astro';import '../../styles/global.css';
-const posts=[['What makes a business website effective?','A practical look at clarity, trust, performance and conversion essentials.','Web development'],['Planning your first mobile app','The questions to answer before moving from an idea to a product build.','App development'],['A smarter foundation for Meta Ads','Why clear goals, tracking and creative testing matter in paid social.','Digital growth']];
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import '../../styles/global.css';
+
+const posts = [
+  [
+    'What Makes a Business Website Effective?',
+    'A practical look at website design, user experience, trust, performance and conversion essentials.',
+    'Web Development'
+  ],
+  [
+    'Planning Your First Mobile App',
+    'Important questions to answer before turning your mobile app idea into a digital product.',
+    'App Development'
+  ],
+  [
+    'A Smarter Foundation for Meta Ads',
+    'Understand why clear campaign goals, audience targeting, tracking and creative testing matter.',
+    'Meta Ads'
+  ]
+];
 ---
-<BaseLayout title="Insights | YOUR BRAND" description="Practical insights on websites, mobile apps and digital advertising."><Header/><main class="shell"><section class="page-hero"><span class="eyebrow">Ideas & insights</span><h1>Useful thinking<br/>for <em>what’s next.</em></h1><p>Practical perspectives on building better digital products, websites and growth campaigns.</p></section><div class="article-grid">{posts.map(([title,desc,tag])=><article class="article-card"><span class="eyebrow">{tag}</span><h3>{title}</h3><p>{desc}</p><span class="text-link">Coming soon</span></article>)}</div><section class="section"><div class="cta-band"><div><h2>Have a question about your next project?</h2><p>We’d be happy to talk through it.</p></div><a class="button" href="/contact/">Contact us ↗</a></div></section></main><Footer/></BaseLayout>
+
+<BaseLayout
+  title="Digital Insights & Business Growth Tips | ScaleUp Agency"
+  description="Explore practical insights from ScaleUp Agency on website development, mobile app development, Facebook and Instagram advertising, and digital business growth."
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <span class="eyebrow">ScaleUp Agency / Ideas & Insights</span>
+      <h1>Useful thinking<br />for <em>what's next.</em></h1>
+      <p>
+        Explore practical perspectives on website development, mobile
+        applications, Meta Ads and digital strategies that help businesses
+        build a stronger online presence.
+      </p>
+    </section>
+
+    <div class="article-grid">
+      {posts.map(([title, desc, tag]) => (
+        <article class="article-card">
+          <span class="eyebrow">{tag}</span>
+          <h3>{title}</h3>
+          <p>{desc}</p>
+          <span class="text-link">Coming soon</span>
+        </article>
+      ))}
+    </div>
+
+    <section class="section">
+      <div class="cta-band">
+        <div>
+          <h2>Have a question about your next project?</h2>
+          <p>We'd be happy to talk through it.</p>
+        </div>
+        <a class="button" href="/contact/">Contact us ↗</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

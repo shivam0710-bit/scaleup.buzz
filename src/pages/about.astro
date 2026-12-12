@@ -1,4 +1,66 @@
+
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';import Header from '../components/Header.astro';import Footer from '../components/Footer.astro';import '../styles/global.css';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
 ---
-<BaseLayout title="About | YOUR BRAND" description="A digital studio combining thoughtful design, technology and performance."><Header/><main class="shell"><section class="page-hero"><span class="eyebrow">About the studio</span><h1>Small details.<br/><em>Meaningful</em> impact.</h1><p>We bring strategy, design and technology together to help businesses create better digital experiences and grow with confidence.</p></section><section class="content-panel"><h2>How we think</h2><p>Good digital work should feel effortless to use and purposeful behind the scenes. We value clear communication, considered design, reliable technology and outcomes that matter to the people using what we build.</p></section><section class="content-panel"><h2>What we believe</h2><p>Clarity over complexity. Useful over ornamental. Collaboration over guesswork. Every project deserves a solution shaped around its real goals.</p></section><section class="section"><div class="cta-band"><div><span class="eyebrow" style="color:#c8d7ff">Let’s build something meaningful</span><h2>Have a challenge we can help solve?</h2></div><a class="button" href="/contact/">Start a conversation ↗</a></div></section></main><Footer/></BaseLayout>
+
+<BaseLayout
+  title="About ScaleUp Agency | Digital & Business Solutions"
+  description="Learn about ScaleUp Agency, a digital and business solutions agency offering website development, mobile app development, Meta Ads and GST and income tax services."
+>
+  <Header />
+  <main class="shell">
+    <section class="page-hero">
+      <span class="eyebrow">About ScaleUp Agency</span>
+      <h1>Small details.<br /><em>Meaningful</em> impact.</h1>
+      <p>
+        ScaleUp Agency brings strategy, design and technology together to help
+        businesses build a strong digital presence and grow with confidence.
+      </p>
+    </section>
+
+    <section class="content-panel">
+      <h2>Who We Are</h2>
+      <p>
+        ScaleUp Agency is a digital and business solutions agency focused on
+        helping businesses grow through professional website development,
+        mobile applications, Facebook and Instagram advertising, and GST and
+        income tax services.
+      </p>
+    </section>
+
+    <section class="content-panel">
+      <h2>How We Think</h2>
+      <p>
+        Good digital work should feel effortless to use and purposeful behind
+        the scenes. We value clear communication, thoughtful design, reliable
+        technology and solutions that create meaningful value for businesses
+        and their customers.
+      </p>
+    </section>
+
+    <section class="content-panel">
+      <h2>What We Believe</h2>
+      <p>
+        Clarity over complexity. Useful over ornamental. Collaboration over
+        guesswork. Every project deserves a practical solution shaped around
+        its real goals.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:#c8d7ff">
+            Let's build something meaningful
+          </span>
+          <h2>Have a challenge we can help solve?</h2>
+        </div>
+        <a class="button" href="/contact/">Start a conversation ↗</a>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
