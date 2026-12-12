@@ -1,22 +1,62 @@
+
 <form class="contact-form" id="contact-form">
-  <label>Your name<input name="name" autocomplete="name" required placeholder="e.g. Alex Morgan" /></label>
-  <label>Work email<input type="email" name="email" autocomplete="email" required placeholder="you@company.com" /></label>
-  <label>What do you need?
+  <label>
+    Your name
+    <input name="name" autocomplete="name" required placeholder="Your name" />
+  </label>
+
+  <label>
+    Work email
+    <input type="email" name="email" autocomplete="email" required placeholder="you@company.com" />
+  </label>
+
+  <label>
+    What do you need?
     <select name="service" required>
-      <option value="">Choose a service</option><option>Web development</option><option>App development</option><option>Meta Ads management</option><option>More than one service</option>
+      <option value="">Choose a service</option>
+      <option>Web development</option>
+      <option>App development</option>
+      <option>Meta Ads management</option>
+      <option>GST & Income Tax Services</option>
+      <option>More than one service</option>
     </select>
   </label>
-  <label>Tell us a little about your project<textarea name="message" rows="4" placeholder="Your goals, timeline and anything else we should know…"></textarea></label>
-  <button class="button button-dark" type="submit">Send enquiry <span>↗</span></button>
-  <p class="form-note">This demo form opens your email app. Connect a form service before launch to receive enquiries automatically.</p>
+
+  <label>
+    Tell us about your project
+    <textarea name="message" rows="4" placeholder="Your goals, timeline and project details..."></textarea>
+  </label>
+
+  <button class="button button-dark" type="submit">
+    Send enquiry <span>↗</span>
+  </button>
+
+  <p class="form-note">
+    You will be redirected to WhatsApp with your enquiry details. Press Send there to submit your enquiry.
+  </p>
 </form>
+
 <script>
   const form = document.querySelector('#contact-form');
+
   form?.addEventListener('submit', (event) => {
     event.preventDefault();
+
+    if (!form.reportValidity()) return;
+
     const data = new FormData(form);
-    const subject = encodeURIComponent(`New ${data.get('service')} enquiry`);
-    const body = encodeURIComponent(`Name: ${data.get('name')}\nEmail: ${data.get('email')}\nService: ${data.get('service')}\n\nProject details:\n${data.get('message')}`);
-    window.location.href = `mailto:hello@example.com?subject=${subject}&body=${body}`;
+
+    const message = `New Website Enquiry - SCALEUP AGENCY
+
+Name: ${data.get('name')}
+Email: ${data.get('email')}
+Service: ${data.get('service')}
+
+Project Details:
+${data.get('message') || 'Not provided'}`;
+
+    const whatsappURL = `https://wa.me/919528817095?text=${encodeURIComponent(message)}`;
+
+    window.location.href = whatsappURL;
   });
 </script>
